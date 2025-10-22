@@ -1,0 +1,10 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+personaje,ar.edu.unahur.obj2,Correr,0,41,0,2,0,7,0,3,0,2
+personaje,ar.edu.unahur.obj2,Avanzar,0,8,0,0,0,4,0,2,0,2
+personaje,ar.edu.unahur.obj2,Subir,0,8,0,0,0,4,0,2,0,2
+personaje,ar.edu.unahur.obj2,Retroceder,0,8,0,0,0,4,0,2,0,2
+personaje,ar.edu.unahur.obj2,Teclado,0,67,0,0,0,10,0,2,0,2
+personaje,ar.edu.unahur.obj2,Jugador,21,107,0,0,5,22,2,10,2,10
+personaje,ar.edu.unahur.obj2,Main,59,0,2,0,14,0,3,0,2,0
+personaje,ar.edu.unahur.obj2,Bajar,0,8,0,0,0,4,0,2,0,2
+personaje,ar.edu.unahur.obj2,MovimientoCommand,0,12,0,0,0,6,0,2,0,2

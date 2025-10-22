@@ -50,6 +50,13 @@ public class Jugador {
     }
 
 
+    public void reset(){
+        this.posX=0;
+        this.posY=0;
+        this.cantMovimientos=0;
+    }
+
+
 
     //Sobreescribo metodoo de clase String
 
